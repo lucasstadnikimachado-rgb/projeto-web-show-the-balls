@@ -1,0 +1,180 @@
+/* sla q nome dar pra esse */
+
+body{
+  background-color: ;
+  width: 500px;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  justify-items: center;
+}
+.box {
+  background-color: pink;
+  width: 500px;
+  heigth: 600px;
+  margin: 10px;
+}
+.box: nth-child(3) {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+html {
+  height: 100%;
+  width: 100%;
+
+  background-color: #e7e4d5;
+}
+
+/*--------------------------------------*/
+
+/* h1's */
+
+#h1_titulo_MAYERS{
+  text-align: center;
+  background-color: gray;
+  border: 2px solid;
+  border-radius: 15%
+}
+
+#h1_titulo_MAYERS2{
+  background-color: gray;
+  text-align: center;
+  border: 2px solid;
+  border-radius: 15%
+}
+
+#h1_titulo_MAYERS3{
+  background-color: gray;
+  text-align: center;
+  border: 2px solid;
+  border-radius: 15%
+}
+
+#h1_titulo_MAYERS4{
+  background-color: gray;
+  text-align: center;
+  border: 2px solid;
+  border-radius: 15%
+}
+
+#h1_titulo_MAYERS5{
+  background-color: gray;
+  text-align: center;
+  border: 2px solid;
+  border-radius: 15%
+}
+
+/*--------------------------------------*/
+
+/* Divs */
+
+#div1{
+  text-align: center;
+  border: 2px solid;
+  border-radius: 15%;
+
+
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+#div2{
+  text-align: center;
+  border: 2px solid;
+  border-radius: 15%;
+  background-color: pink;
+
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+#div3{
+  text-align: center;
+  border: 2px solid;
+  border-radius: 15%;
+  background-color: pink;
+
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+#div4{
+  text-align: center;
+  border: 2px solid;
+  border-radius: 15%;
+  background-color: pink;
+
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+#div5{
+  text-align: center;
+  border: 2px solid;
+  border-radius: 15%;
+  background-color: pink;
+
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+/*--------------------------------------*/
+
+/* Links */
+
+#google{
+  border: 5px solid;
+  border-color: blue;
+  background-color: pink;
+  margin: 10px;
+}
+
+#yt{
+  border: 5px solid;
+  border-color: blue;
+  background-color: pink;
+  margin: 10px;
+}
+
+#alura{
+  border: 5px solid;
+  border-color: blue;
+  background-color: pink;
+  margin: 10px;
+}
+
+#gmail{
+  border: 5px solid;
+  border-color: blue;
+  background-color: pink;
+  margin: 10px;
+}
+
+.box:hover{
+transform: scale(1.2);
+}
